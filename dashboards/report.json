@@ -1,0 +1,12 @@
+[
+  {"Category": "Baby Care", "Revenue": 10000},
+  {"Category": "Bakery, Cakes & Dairy", "Revenue": 15000},
+  {"Category": "Beauty & Hygiene", "Revenue": 20000},
+  {"Category": "Beverages", "Revenue": 5000},
+  {"Category": "Cleaning & Household", "Revenue": 12000},
+  {"Category": "Foodgrains, Oil & Masala", "Revenue": 8000},
+  {"Category": "Fruits & Vegetables", "Revenue": 30000},
+  {"Category": "Gourmet & World Food", "Revenue": 25000},
+  {"Category": "Kitchen, Garden & Pets", "Revenue": 40000},
+  {"Category": "Snacks & Branded Foods", "Revenue": 60000}
+]
